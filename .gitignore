@@ -35,3 +35,6 @@ build/
 designs/
 .env
 .terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
