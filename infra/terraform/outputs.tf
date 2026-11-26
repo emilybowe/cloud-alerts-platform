@@ -12,3 +12,8 @@ output "private_subnet_ids" {
   description = "IDs of the private subnets"
   value = module.vpc.private_subnets
 }
+
+output "repository_url" {
+  description = "ECR URL for docker push and the ECS task image"
+  value       = aws_ecr_repository.ecr.repository_url
+}
