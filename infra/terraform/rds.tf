@@ -16,7 +16,7 @@ resource "aws_db_instance" "db" {
 }
 
 resource "aws_security_group" "db" {
-  name = var.project_name + "-db"
+  name = "${var.project_name}-db"
   description = "Postgres"
   vpc_id = module.vpc.vpc_id
   tags = {
@@ -26,7 +26,7 @@ resource "aws_security_group" "db" {
 }
 
 resource "aws_db_subnet_group" "db" {
-  name       = var.project_name + "-db"
+  name       = "${var.project_name}-db"
   subnet_ids = module.vpc.private_subnets
 
   tags = {
