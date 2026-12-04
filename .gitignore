@@ -38,3 +38,4 @@ designs/
 *.tfstate
 *.tfstate.backup
 *.tfplan
+.DS_Store
